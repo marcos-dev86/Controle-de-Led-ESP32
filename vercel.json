@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/led/:n/:acao", "destination": "/api/led?n=:n&acao=:acao" }
+  ]
+}
